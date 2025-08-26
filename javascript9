@@ -1,0 +1,5 @@
+function marathonDistance(arr) {
+  // Convert all negative distances to positive and sum them up
+  const totalDistance = arr.reduce((sum, num) => sum + Math.abs(num), 0);
+  return totalDistance === 25;
+}
